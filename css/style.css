@@ -88,7 +88,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   position: absolute; left: 50%; top: calc(250 * var(--u)); transform: translateX(-50%);
   width: calc(300 * var(--u)); --logo-main: var(--azul-escuro); --logo-studio: var(--azul-escuro);
 }
-.hero__logo svg { width: 100%; height: auto; aspect-ratio: 4193 / 2052; }
+.hero__logo svg { width: 100%; height: auto; aspect-ratio: 533 / 282; }
 .hero--sobre .hero__bg { object-position: 50% 55%; }
 .hero--home .hero__bg { object-position: 50% 0%; }
 .hero__title {
